@@ -167,6 +167,9 @@ conda-meta/
 .spyderproject
 .spyproject
 
+# SQLite database files
+*.db
+
 # Rope project settings
 .ropeproject
 

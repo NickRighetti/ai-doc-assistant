@@ -7,7 +7,7 @@ This project is an API that answers questions about documents using AI. Right no
 - [x] FastAPI app running
 - [x] `/ask` endpoint that answers questions using Claude
 - [ ] Answer questions from my own documents (RAG) with citations
-- [ ] Log questions and answers to a SQL database
+- [x] Log questions and answers to a SQL database
 - [ ] Test accuracy, speed and cost
 - [ ] Deploy to my home lab
 
