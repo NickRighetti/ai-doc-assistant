@@ -22,7 +22,7 @@ class AskRequest(BaseModel):
 app = FastAPI()
 @app.get("/")
 async def root():
-    return {"message": "My name is Nick Righetti and i am a CHAD!"}
+    return {"message": "ai-doc-assistant is running."}
 
 @app.post("/ask")
 async def ask(request: AskRequest):

@@ -13,7 +13,7 @@ This project is an API that answers questions about documents using AI. Right no
 
 ## Tech
 
-Python, FastAPI, Claude API, Git
+Python, FastAPI, Claude API, Git, SQLite
 
 ## How to run it
 
@@ -38,3 +38,5 @@ fastapi dev main.py
 ```
 
 Open `http://127.0.0.1:8000/docs` to try the `/ask` endpoint.
+
+The SQLite database (`asks.db`) is created automatically the first time the app runs.
