@@ -31,7 +31,10 @@ async def ask(request: AskRequest):
         max_tokens=1000,
         messages=[{"role": "user", "content": request.question}],
     )
-    answer = message.content[0].text
+    answer = ""
+    for block in message.content:
+        if block.type == "text":
+            answer = block.text
     conn.execute(
         "INSERT INTO asks (asked_at, question, answer) VALUES (datetime('now'), ?, ?)",
         (request.question, answer),
